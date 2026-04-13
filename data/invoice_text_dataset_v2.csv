@@ -1,0 +1,1431 @@
+id,raw_text,invoice_no,total,gst,date,vendor
+1,"Big Bazaar
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6992
+    Date : 2024-08-06
+
+    Item Amount : Rs. 951
+    GST Amount : Rs. 208
+    Total Payable : Rs. 1159
+
+    This is a computer generated invoice",INV6992,1159,208,2024-08-06,Big Bazaar
+2,"Big Bazaar
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2441
+    Date : 23-05-2024
+
+    Item Amount : Rs. 1818
+    GST Amount : Rs. 376
+    Total Payable : Rs. 2194
+
+    This is a computer generated invoice",INV2441,2194,376,2024-05-23,Big Bazaar
+3,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV9561
+    Date : 07 February 2024
+
+    Item Amount : Rs. 1861
+    GST Amount : Rs. 96
+    Total Payable : Rs. 1957
+
+    This is a computer generated invoice",INV9561,1957,96,2024-02-07,Amazon Seller Services
+4,"Tata Motors
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV5299
+    Date : 28 Sep 2024
+
+    Item Amount : Rs. 2283
+    GST Amount : Rs. 336
+    Total Payable : Rs. 2619
+
+    This is a computer generated invoice",INV5299,2619,336,2024-09-28,Tata Motors
+5,"DMart
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6865
+    Date : 24-06-2023
+
+    Item Amount : Rs. 2290
+    GST Amount : Rs. 492
+    Total Payable : Rs. 2782
+
+    This is a computer generated invoice",INV6865,2782,492,2023-06-24,DMart
+6,"Flipkart Internet Pvt Ltd
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3994
+    Date : 11 August 2024
+
+    Item Amount : Rs. 4135
+    GST Amount : Rs. 485
+    Total Payable : Rs. 4620
+
+    This is a computer generated invoice",INV3994,4620,485,2024-08-11,Flipkart Internet Pvt Ltd
+7,"HDFC Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6466
+    Date : 07/04/2023
+
+    Item Amount : Rs. 1966
+    GST Amount : Rs. 498
+    Total Payable : Rs. 2464
+
+    This is a computer generated invoice",INV6466,2464,498,2023-04-07,HDFC Bank
+8,"Big Bazaar
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2044
+    Date : 07/11/2024
+
+    Item Amount : Rs. 651
+    GST Amount : Rs. 268
+    Total Payable : Rs. 919
+
+    This is a computer generated invoice",INV2044,919,268,2024-11-07,Big Bazaar
+9,"HDFC Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV4929
+    Date : 14/12/2024
+
+    Item Amount : Rs. 3671
+    GST Amount : Rs. 353
+    Total Payable : Rs. 4024
+
+    This is a computer generated invoice",INV4929,4024,353,2024-12-14,HDFC Bank
+10,"Airtel Payments Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2162
+    Date : 03/02/2023
+
+    Item Amount : Rs. 1714
+    GST Amount : Rs. 224
+    Total Payable : Rs. 1938
+
+    This is a computer generated invoice",INV2162,1938,224,2023-02-03,Airtel Payments Bank
+11,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV7071
+    Date : 12 Dec 2024
+
+    Item Amount : Rs. 735
+    GST Amount : Rs. 61
+    Total Payable : Rs. 796
+
+    This is a computer generated invoice",INV7071,796,61,2024-12-12,Amazon Seller Services
+12,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV9793
+    Date : 06 September 2024
+
+    Item Amount : Rs. 1524
+    GST Amount : Rs. 89
+    Total Payable : Rs. 1613
+
+    This is a computer generated invoice",INV9793,1613,89,2024-09-06,Jio Platforms
+13,"Tata Motors
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV4283
+    Date : 30 September 2023
+
+    Item Amount : Rs. 2450
+    GST Amount : Rs. 374
+    Total Payable : Rs. 2824
+
+    This is a computer generated invoice",INV4283,2824,374,2023-09-30,Tata Motors
+14,"HDFC Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV5393
+    Date : 13/10/2024
+
+    Item Amount : Rs. 2820
+    GST Amount : Rs. 301
+    Total Payable : Rs. 3121
+
+    This is a computer generated invoice",INV5393,3121,301,2024-10-13,HDFC Bank
+15,"Wipro Technologies
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV5452
+    Date : 30/09/2024
+
+    Item Amount : Rs. 4831
+    GST Amount : Rs. 300
+    Total Payable : Rs. 5131
+
+    This is a computer generated invoice",INV5452,5131,300,2024-09-30,Wipro Technologies
+16,"Airtel Payments Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6924
+    Date : 25/12/2023
+
+    Item Amount : Rs. 1022
+    GST Amount : Rs. 314
+    Total Payable : Rs. 1336
+
+    This is a computer generated invoice",INV6924,1336,314,2023-12-25,Airtel Payments Bank
+17,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6155
+    Date : 2023-03-26
+
+    Item Amount : Rs. 4198
+    GST Amount : Rs. 253
+    Total Payable : Rs. 4451
+
+    This is a computer generated invoice",INV6155,4451,253,2023-03-26,Amazon Seller Services
+18,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV8966
+    Date : 04 Dec 2024
+
+    Item Amount : Rs. 2099
+    GST Amount : Rs. 52
+    Total Payable : Rs. 2151
+
+    This is a computer generated invoice",INV8966,2151,52,2024-12-04,Jio Platforms
+19,"HDFC Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2142
+    Date : 2024-07-08
+
+    Item Amount : Rs. 4088
+    GST Amount : Rs. 344
+    Total Payable : Rs. 4432
+
+    This is a computer generated invoice",INV2142,4432,344,2024-07-08,HDFC Bank
+20,"DMart
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3075
+    Date : 14-05-2023
+
+    Item Amount : Rs. 3693
+    GST Amount : Rs. 491
+    Total Payable : Rs. 4184
+
+    This is a computer generated invoice",INV3075,4184,491,2023-05-14,DMart
+21,"Reliance Retail
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV7086
+    Date : 16 Jun 2023
+
+    Item Amount : Rs. 665
+    GST Amount : Rs. 74
+    Total Payable : Rs. 739
+
+    This is a computer generated invoice",INV7086,739,74,2023-06-16,Reliance Retail
+22,"Tata Motors
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV5637
+    Date : 01 September 2023
+
+    Item Amount : Rs. 2349
+    GST Amount : Rs. 246
+    Total Payable : Rs. 2595
+
+    This is a computer generated invoice",INV5637,2595,246,2023-09-01,Tata Motors
+23,"Wipro Technologies
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV5872
+    Date : 2023-02-14
+
+    Item Amount : Rs. 929
+    GST Amount : Rs. 111
+    Total Payable : Rs. 1040
+
+    This is a computer generated invoice",INV5872,1040,111,2023-02-14,Wipro Technologies
+24,"Airtel Payments Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1505
+    Date : 27 Sep 2024
+
+    Item Amount : Rs. 1804
+    GST Amount : Rs. 267
+    Total Payable : Rs. 2071
+
+    This is a computer generated invoice",INV1505,2071,267,2024-09-27,Airtel Payments Bank
+25,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV4857
+    Date : 03/06/2023
+
+    Item Amount : Rs. 746
+    GST Amount : Rs. 423
+    Total Payable : Rs. 1169
+
+    This is a computer generated invoice",INV4857,1169,423,2023-06-03,Jio Platforms
+26,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3176
+    Date : 23/11/2023
+
+    Item Amount : Rs. 2083
+    GST Amount : Rs. 68
+    Total Payable : Rs. 2151
+
+    This is a computer generated invoice",INV3176,2151,68,2023-11-23,Amazon Seller Services
+27,"Airtel Payments Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV5904
+    Date : 06/10/2023
+
+    Item Amount : Rs. 2831
+    GST Amount : Rs. 324
+    Total Payable : Rs. 3155
+
+    This is a computer generated invoice",INV5904,3155,324,2023-10-06,Airtel Payments Bank
+28,"Big Bazaar
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV8857
+    Date : 16/02/2024
+
+    Item Amount : Rs. 4091
+    GST Amount : Rs. 369
+    Total Payable : Rs. 4460
+
+    This is a computer generated invoice",INV8857,4460,369,2024-02-16,Big Bazaar
+29,"Airtel Payments Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV7330
+    Date : 2023-07-03
+
+    Item Amount : Rs. 704
+    GST Amount : Rs. 204
+    Total Payable : Rs. 908
+
+    This is a computer generated invoice",INV7330,908,204,2023-07-03,Airtel Payments Bank
+30,"HDFC Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV5878
+    Date : 2023-06-20
+
+    Item Amount : Rs. 3043
+    GST Amount : Rs. 139
+    Total Payable : Rs. 3182
+
+    This is a computer generated invoice",INV5878,3182,139,2023-06-20,HDFC Bank
+31,"Infosys Limited
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1172
+    Date : 22-09-2024
+
+    Item Amount : Rs. 3210
+    GST Amount : Rs. 123
+    Total Payable : Rs. 3333
+
+    This is a computer generated invoice",INV1172,3333,123,2024-09-22,Infosys Limited
+32,"DMart
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6939
+    Date : 08-12-2024
+
+    Item Amount : Rs. 2916
+    GST Amount : Rs. 489
+    Total Payable : Rs. 3405
+
+    This is a computer generated invoice",INV6939,3405,489,2024-12-08,DMart
+33,"Big Bazaar
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV7845
+    Date : 11 October 2024
+
+    Item Amount : Rs. 897
+    GST Amount : Rs. 323
+    Total Payable : Rs. 1220
+
+    This is a computer generated invoice",INV7845,1220,323,2024-10-11,Big Bazaar
+34,"Wipro Technologies
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV9679
+    Date : 04 May 2023
+
+    Item Amount : Rs. 4115
+    GST Amount : Rs. 163
+    Total Payable : Rs. 4278
+
+    This is a computer generated invoice",INV9679,4278,163,2023-05-04,Wipro Technologies
+35,"ICICI Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3275
+    Date : 17 Feb 2023
+
+    Item Amount : Rs. 3457
+    GST Amount : Rs. 52
+    Total Payable : Rs. 3509
+
+    This is a computer generated invoice",INV3275,3509,52,2023-02-17,ICICI Bank
+36,"Reliance Retail
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV8974
+    Date : 2024-09-26
+
+    Item Amount : Rs. 4560
+    GST Amount : Rs. 499
+    Total Payable : Rs. 5059
+
+    This is a computer generated invoice",INV8974,5059,499,2024-09-26,Reliance Retail
+37,"Infosys Limited
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV8588
+    Date : 20 Nov 2024
+
+    Item Amount : Rs. 3981
+    GST Amount : Rs. 324
+    Total Payable : Rs. 4305
+
+    This is a computer generated invoice",INV8588,4305,324,2024-11-20,Infosys Limited
+38,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2888
+    Date : 2023-03-30
+
+    Item Amount : Rs. 1853
+    GST Amount : Rs. 121
+    Total Payable : Rs. 1974
+
+    This is a computer generated invoice",INV2888,1974,121,2023-03-30,Jio Platforms
+39,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2858
+    Date : 11 Apr 2023
+
+    Item Amount : Rs. 1301
+    GST Amount : Rs. 428
+    Total Payable : Rs. 1729
+
+    This is a computer generated invoice",INV2858,1729,428,2023-04-11,Jio Platforms
+40,"Infosys Limited
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV9176
+    Date : 16 Nov 2023
+
+    Item Amount : Rs. 4739
+    GST Amount : Rs. 229
+    Total Payable : Rs. 4968
+
+    This is a computer generated invoice",INV9176,4968,229,2023-11-16,Infosys Limited
+41,"Flipkart Internet Pvt Ltd
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2167
+    Date : 2023-05-14
+
+    Item Amount : Rs. 793
+    GST Amount : Rs. 274
+    Total Payable : Rs. 1067
+
+    This is a computer generated invoice",INV2167,1067,274,2023-05-14,Flipkart Internet Pvt Ltd
+42,"Big Bazaar
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2819
+    Date : 05 November 2023
+
+    Item Amount : Rs. 2168
+    GST Amount : Rs. 93
+    Total Payable : Rs. 2261
+
+    This is a computer generated invoice",INV2819,2261,93,2023-11-05,Big Bazaar
+43,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6454
+    Date : 2023-01-27
+
+    Item Amount : Rs. 4019
+    GST Amount : Rs. 393
+    Total Payable : Rs. 4412
+
+    This is a computer generated invoice",INV6454,4412,393,2023-01-27,Amazon Seller Services
+44,"Tata Motors
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6626
+    Date : 15 Apr 2023
+
+    Item Amount : Rs. 2284
+    GST Amount : Rs. 217
+    Total Payable : Rs. 2501
+
+    This is a computer generated invoice",INV6626,2501,217,2023-04-15,Tata Motors
+45,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV7850
+    Date : 29 Apr 2024
+
+    Item Amount : Rs. 2312
+    GST Amount : Rs. 353
+    Total Payable : Rs. 2665
+
+    This is a computer generated invoice",INV7850,2665,353,2024-04-29,Jio Platforms
+46,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV5493
+    Date : 26-04-2023
+
+    Item Amount : Rs. 2813
+    GST Amount : Rs. 312
+    Total Payable : Rs. 3125
+
+    This is a computer generated invoice",INV5493,3125,312,2023-04-26,Amazon Seller Services
+47,"Reliance Retail
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6474
+    Date : 2023-11-02
+
+    Item Amount : Rs. 1143
+    GST Amount : Rs. 325
+    Total Payable : Rs. 1468
+
+    This is a computer generated invoice",INV6474,1468,325,2023-11-02,Reliance Retail
+48,"HDFC Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3730
+    Date : 2023-01-25
+
+    Item Amount : Rs. 2649
+    GST Amount : Rs. 205
+    Total Payable : Rs. 2854
+
+    This is a computer generated invoice",INV3730,2854,205,2023-01-25,HDFC Bank
+49,"DMart
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV8165
+    Date : 04-09-2023
+
+    Item Amount : Rs. 691
+    GST Amount : Rs. 143
+    Total Payable : Rs. 834
+
+    This is a computer generated invoice",INV8165,834,143,2023-09-04,DMart
+50,"HDFC Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3572
+    Date : 23/06/2024
+
+    Item Amount : Rs. 2578
+    GST Amount : Rs. 126
+    Total Payable : Rs. 2704
+
+    This is a computer generated invoice",INV3572,2704,126,2024-06-23,HDFC Bank
+51,"HDFC Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2118
+    Date : 01 November 2024
+
+    Item Amount : Rs. 1396
+    GST Amount : Rs. 313
+    Total Payable : Rs. 1709
+
+    This is a computer generated invoice",INV2118,1709,313,2024-11-01,HDFC Bank
+52,"DMart
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2459
+    Date : 09-01-2024
+
+    Item Amount : Rs. 4004
+    GST Amount : Rs. 405
+    Total Payable : Rs. 4409
+
+    This is a computer generated invoice",INV2459,4409,405,2024-01-09,DMart
+53,"Reliance Retail
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV8541
+    Date : 17 Dec 2024
+
+    Item Amount : Rs. 4580
+    GST Amount : Rs. 224
+    Total Payable : Rs. 4804
+
+    This is a computer generated invoice",INV8541,4804,224,2024-12-17,Reliance Retail
+54,"ICICI Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV7025
+    Date : 2024-01-30
+
+    Item Amount : Rs. 536
+    GST Amount : Rs. 58
+    Total Payable : Rs. 594
+
+    This is a computer generated invoice",INV7025,594,58,2024-01-30,ICICI Bank
+55,"Tata Motors
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3256
+    Date : 2023-07-13
+
+    Item Amount : Rs. 2122
+    GST Amount : Rs. 184
+    Total Payable : Rs. 2306
+
+    This is a computer generated invoice",INV3256,2306,184,2023-07-13,Tata Motors
+56,"Flipkart Internet Pvt Ltd
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV5996
+    Date : 06 Jan 2024
+
+    Item Amount : Rs. 4366
+    GST Amount : Rs. 104
+    Total Payable : Rs. 4470
+
+    This is a computer generated invoice",INV5996,4470,104,2024-01-06,Flipkart Internet Pvt Ltd
+57,"Airtel Payments Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1127
+    Date : 12 Nov 2023
+
+    Item Amount : Rs. 2327
+    GST Amount : Rs. 62
+    Total Payable : Rs. 2389
+
+    This is a computer generated invoice",INV1127,2389,62,2023-11-12,Airtel Payments Bank
+58,"Wipro Technologies
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV4685
+    Date : 18/06/2023
+
+    Item Amount : Rs. 2777
+    GST Amount : Rs. 228
+    Total Payable : Rs. 3005
+
+    This is a computer generated invoice",INV4685,3005,228,2023-06-18,Wipro Technologies
+59,"ICICI Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3011
+    Date : 04 September 2023
+
+    Item Amount : Rs. 2283
+    GST Amount : Rs. 347
+    Total Payable : Rs. 2630
+
+    This is a computer generated invoice",INV3011,2630,347,2023-09-04,ICICI Bank
+60,"Big Bazaar
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV4147
+    Date : 04/03/2023
+
+    Item Amount : Rs. 1973
+    GST Amount : Rs. 211
+    Total Payable : Rs. 2184
+
+    This is a computer generated invoice",INV4147,2184,211,2023-03-04,Big Bazaar
+61,"Infosys Limited
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3903
+    Date : 15/08/2024
+
+    Item Amount : Rs. 3049
+    GST Amount : Rs. 488
+    Total Payable : Rs. 3537
+
+    This is a computer generated invoice",INV3903,3537,488,2024-08-15,Infosys Limited
+62,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1158
+    Date : 2024-05-02
+
+    Item Amount : Rs. 1785
+    GST Amount : Rs. 261
+    Total Payable : Rs. 2046
+
+    This is a computer generated invoice",INV1158,2046,261,2024-05-02,Amazon Seller Services
+63,"Reliance Retail
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV9775
+    Date : 24/05/2023
+
+    Item Amount : Rs. 3288
+    GST Amount : Rs. 67
+    Total Payable : Rs. 3355
+
+    This is a computer generated invoice",INV9775,3355,67,2023-05-24,Reliance Retail
+64,"Wipro Technologies
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV8831
+    Date : 24-02-2023
+
+    Item Amount : Rs. 2156
+    GST Amount : Rs. 360
+    Total Payable : Rs. 2516
+
+    This is a computer generated invoice",INV8831,2516,360,2023-02-24,Wipro Technologies
+65,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3348
+    Date : 05/06/2024
+
+    Item Amount : Rs. 1843
+    GST Amount : Rs. 330
+    Total Payable : Rs. 2173
+
+    This is a computer generated invoice",INV3348,2173,330,2024-06-05,Jio Platforms
+66,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2765
+    Date : 26 September 2024
+
+    Item Amount : Rs. 2877
+    GST Amount : Rs. 116
+    Total Payable : Rs. 2993
+
+    This is a computer generated invoice",INV2765,2993,116,2024-09-26,Amazon Seller Services
+67,"Reliance Retail
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1342
+    Date : 16 July 2023
+
+    Item Amount : Rs. 3900
+    GST Amount : Rs. 308
+    Total Payable : Rs. 4208
+
+    This is a computer generated invoice",INV1342,4208,308,2023-07-16,Reliance Retail
+68,"Airtel Payments Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV9546
+    Date : 25 November 2023
+
+    Item Amount : Rs. 1884
+    GST Amount : Rs. 170
+    Total Payable : Rs. 2054
+
+    This is a computer generated invoice",INV9546,2054,170,2023-11-25,Airtel Payments Bank
+69,"Tata Motors
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3991
+    Date : 29 January 2024
+
+    Item Amount : Rs. 2763
+    GST Amount : Rs. 317
+    Total Payable : Rs. 3080
+
+    This is a computer generated invoice",INV3991,3080,317,2024-01-29,Tata Motors
+70,"Flipkart Internet Pvt Ltd
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1874
+    Date : 09 Jul 2023
+
+    Item Amount : Rs. 675
+    GST Amount : Rs. 288
+    Total Payable : Rs. 963
+
+    This is a computer generated invoice",INV1874,963,288,2023-07-09,Flipkart Internet Pvt Ltd
+71,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3965
+    Date : 17-08-2023
+
+    Item Amount : Rs. 2203
+    GST Amount : Rs. 243
+    Total Payable : Rs. 2446
+
+    This is a computer generated invoice",INV3965,2446,243,2023-08-17,Amazon Seller Services
+72,"Airtel Payments Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3319
+    Date : 13-06-2023
+
+    Item Amount : Rs. 2254
+    GST Amount : Rs. 369
+    Total Payable : Rs. 2623
+
+    This is a computer generated invoice",INV3319,2623,369,2023-06-13,Airtel Payments Bank
+73,"Big Bazaar
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6347
+    Date : 30-08-2023
+
+    Item Amount : Rs. 623
+    GST Amount : Rs. 126
+    Total Payable : Rs. 749
+
+    This is a computer generated invoice",INV6347,749,126,2023-08-30,Big Bazaar
+74,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2353
+    Date : 27 November 2023
+
+    Item Amount : Rs. 3680
+    GST Amount : Rs. 292
+    Total Payable : Rs. 3972
+
+    This is a computer generated invoice",INV2353,3972,292,2023-11-27,Amazon Seller Services
+75,"Flipkart Internet Pvt Ltd
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV9312
+    Date : 17 September 2023
+
+    Item Amount : Rs. 4830
+    GST Amount : Rs. 213
+    Total Payable : Rs. 5043
+
+    This is a computer generated invoice",INV9312,5043,213,2023-09-17,Flipkart Internet Pvt Ltd
+76,"HDFC Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV8071
+    Date : 05-07-2023
+
+    Item Amount : Rs. 4131
+    GST Amount : Rs. 399
+    Total Payable : Rs. 4530
+
+    This is a computer generated invoice",INV8071,4530,399,2023-07-05,HDFC Bank
+77,"Tata Motors
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV7497
+    Date : 28 Mar 2024
+
+    Item Amount : Rs. 2030
+    GST Amount : Rs. 340
+    Total Payable : Rs. 2370
+
+    This is a computer generated invoice",INV7497,2370,340,2024-03-28,Tata Motors
+78,"Infosys Limited
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV5439
+    Date : 02 December 2024
+
+    Item Amount : Rs. 1777
+    GST Amount : Rs. 198
+    Total Payable : Rs. 1975
+
+    This is a computer generated invoice",INV5439,1975,198,2024-12-02,Infosys Limited
+79,"Reliance Retail
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3701
+    Date : 10 Mar 2023
+
+    Item Amount : Rs. 2457
+    GST Amount : Rs. 425
+    Total Payable : Rs. 2882
+
+    This is a computer generated invoice",INV3701,2882,425,2023-03-10,Reliance Retail
+80,"ICICI Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6719
+    Date : 04 Oct 2023
+
+    Item Amount : Rs. 1833
+    GST Amount : Rs. 301
+    Total Payable : Rs. 2134
+
+    This is a computer generated invoice",INV6719,2134,301,2023-10-04,ICICI Bank
+81,"DMart
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV9231
+    Date : 25 November 2023
+
+    Item Amount : Rs. 4821
+    GST Amount : Rs. 179
+    Total Payable : Rs. 5000
+
+    This is a computer generated invoice",INV9231,5000,179,2023-11-25,DMart
+82,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV7508
+    Date : 26/08/2023
+
+    Item Amount : Rs. 3571
+    GST Amount : Rs. 307
+    Total Payable : Rs. 3878
+
+    This is a computer generated invoice",INV7508,3878,307,2023-08-26,Jio Platforms
+83,"Wipro Technologies
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6919
+    Date : 06 May 2024
+
+    Item Amount : Rs. 898
+    GST Amount : Rs. 253
+    Total Payable : Rs. 1151
+
+    This is a computer generated invoice",INV6919,1151,253,2024-05-06,Wipro Technologies
+84,"DMart
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6285
+    Date : 2024-07-23
+
+    Item Amount : Rs. 1910
+    GST Amount : Rs. 449
+    Total Payable : Rs. 2359
+
+    This is a computer generated invoice",INV6285,2359,449,2024-07-23,DMart
+85,"ICICI Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV9098
+    Date : 2024-01-10
+
+    Item Amount : Rs. 4784
+    GST Amount : Rs. 135
+    Total Payable : Rs. 4919
+
+    This is a computer generated invoice",INV9098,4919,135,2024-01-10,ICICI Bank
+86,"Infosys Limited
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3511
+    Date : 16/06/2024
+
+    Item Amount : Rs. 4928
+    GST Amount : Rs. 97
+    Total Payable : Rs. 5025
+
+    This is a computer generated invoice",INV3511,5025,97,2024-06-16,Infosys Limited
+87,"ICICI Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2376
+    Date : 03-12-2023
+
+    Item Amount : Rs. 2491
+    GST Amount : Rs. 316
+    Total Payable : Rs. 2807
+
+    This is a computer generated invoice",INV2376,2807,316,2023-12-03,ICICI Bank
+88,"Infosys Limited
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3979
+    Date : 31/05/2023
+
+    Item Amount : Rs. 2325
+    GST Amount : Rs. 243
+    Total Payable : Rs. 2568
+
+    This is a computer generated invoice",INV3979,2568,243,2023-05-31,Infosys Limited
+89,"Tata Motors
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1007
+    Date : 15 March 2024
+
+    Item Amount : Rs. 2270
+    GST Amount : Rs. 151
+    Total Payable : Rs. 2421
+
+    This is a computer generated invoice",INV1007,2421,151,2024-03-15,Tata Motors
+90,"Wipro Technologies
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV4575
+    Date : 10 Mar 2024
+
+    Item Amount : Rs. 569
+    GST Amount : Rs. 328
+    Total Payable : Rs. 897
+
+    This is a computer generated invoice",INV4575,897,328,2024-03-10,Wipro Technologies
+91,"Reliance Retail
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3188
+    Date : 11-06-2023
+
+    Item Amount : Rs. 2881
+    GST Amount : Rs. 336
+    Total Payable : Rs. 3217
+
+    This is a computer generated invoice",INV3188,3217,336,2023-06-11,Reliance Retail
+92,"HDFC Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV5577
+    Date : 11/05/2023
+
+    Item Amount : Rs. 1653
+    GST Amount : Rs. 75
+    Total Payable : Rs. 1728
+
+    This is a computer generated invoice",INV5577,1728,75,2023-05-11,HDFC Bank
+93,"DMart
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6161
+    Date : 2024-05-13
+
+    Item Amount : Rs. 4836
+    GST Amount : Rs. 369
+    Total Payable : Rs. 5205
+
+    This is a computer generated invoice",INV6161,5205,369,2024-05-13,DMart
+94,"Big Bazaar
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV7203
+    Date : 25-02-2024
+
+    Item Amount : Rs. 1381
+    GST Amount : Rs. 365
+    Total Payable : Rs. 1746
+
+    This is a computer generated invoice",INV7203,1746,365,2024-02-25,Big Bazaar
+95,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3615
+    Date : 20-01-2024
+
+    Item Amount : Rs. 1211
+    GST Amount : Rs. 239
+    Total Payable : Rs. 1450
+
+    This is a computer generated invoice",INV3615,1450,239,2024-01-20,Jio Platforms
+96,"ICICI Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1584
+    Date : 31-10-2024
+
+    Item Amount : Rs. 1606
+    GST Amount : Rs. 324
+    Total Payable : Rs. 1930
+
+    This is a computer generated invoice",INV1584,1930,324,2024-10-31,ICICI Bank
+97,"Infosys Limited
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV5310
+    Date : 09 July 2024
+
+    Item Amount : Rs. 4959
+    GST Amount : Rs. 169
+    Total Payable : Rs. 5128
+
+    This is a computer generated invoice",INV5310,5128,169,2024-07-09,Infosys Limited
+98,"Infosys Limited
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV4045
+    Date : 03 October 2023
+
+    Item Amount : Rs. 4336
+    GST Amount : Rs. 81
+    Total Payable : Rs. 4417
+
+    This is a computer generated invoice",INV4045,4417,81,2023-10-03,Infosys Limited
+99,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3225
+    Date : 09 April 2024
+
+    Item Amount : Rs. 2605
+    GST Amount : Rs. 349
+    Total Payable : Rs. 2954
+
+    This is a computer generated invoice",INV3225,2954,349,2024-04-09,Jio Platforms
+100,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1315
+    Date : 17/03/2024
+
+    Item Amount : Rs. 3506
+    GST Amount : Rs. 345
+    Total Payable : Rs. 3851
+
+    This is a computer generated invoice",INV1315,3851,345,2024-03-17,Amazon Seller Services
+101,"Infosys Limited
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV7708
+    Date : 04-05-2024
+
+    Item Amount : Rs. 3536
+    GST Amount : Rs. 68
+    Total Payable : Rs. 3604
+
+    This is a computer generated invoice",INV7708,3604,68,2024-05-04,Infosys Limited
+102,"Flipkart Internet Pvt Ltd
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2064
+    Date : 04 Jun 2023
+
+    Item Amount : Rs. 1042
+    GST Amount : Rs. 58
+    Total Payable : Rs. 1100
+
+    This is a computer generated invoice",INV2064,1100,58,2023-06-04,Flipkart Internet Pvt Ltd
+103,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1285
+    Date : 12-05-2024
+
+    Item Amount : Rs. 1651
+    GST Amount : Rs. 251
+    Total Payable : Rs. 1902
+
+    This is a computer generated invoice",INV1285,1902,251,2024-05-12,Amazon Seller Services
+104,"Airtel Payments Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2723
+    Date : 21-02-2023
+
+    Item Amount : Rs. 4554
+    GST Amount : Rs. 222
+    Total Payable : Rs. 4776
+
+    This is a computer generated invoice",INV2723,4776,222,2023-02-21,Airtel Payments Bank
+105,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV2607
+    Date : 17 Jul 2023
+
+    Item Amount : Rs. 1289
+    GST Amount : Rs. 493
+    Total Payable : Rs. 1782
+
+    This is a computer generated invoice",INV2607,1782,493,2023-07-17,Jio Platforms
+106,"Big Bazaar
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6932
+    Date : 18 April 2024
+
+    Item Amount : Rs. 3169
+    GST Amount : Rs. 126
+    Total Payable : Rs. 3295
+
+    This is a computer generated invoice",INV6932,3295,126,2024-04-18,Big Bazaar
+107,"Tata Motors
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV8130
+    Date : 21/07/2024
+
+    Item Amount : Rs. 3551
+    GST Amount : Rs. 487
+    Total Payable : Rs. 4038
+
+    This is a computer generated invoice",INV8130,4038,487,2024-07-21,Tata Motors
+108,"DMart
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6895
+    Date : 2024-07-29
+
+    Item Amount : Rs. 873
+    GST Amount : Rs. 50
+    Total Payable : Rs. 923
+
+    This is a computer generated invoice",INV6895,923,50,2024-07-29,DMart
+109,"HDFC Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3240
+    Date : 18/08/2023
+
+    Item Amount : Rs. 864
+    GST Amount : Rs. 245
+    Total Payable : Rs. 1109
+
+    This is a computer generated invoice",INV3240,1109,245,2023-08-18,HDFC Bank
+110,"ICICI Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1945
+    Date : 2023-02-16
+
+    Item Amount : Rs. 4551
+    GST Amount : Rs. 443
+    Total Payable : Rs. 4994
+
+    This is a computer generated invoice",INV1945,4994,443,2023-02-16,ICICI Bank
+111,"HDFC Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3623
+    Date : 2024-12-24
+
+    Item Amount : Rs. 1820
+    GST Amount : Rs. 311
+    Total Payable : Rs. 2131
+
+    This is a computer generated invoice",INV3623,2131,311,2024-12-24,HDFC Bank
+112,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1473
+    Date : 06/05/2023
+
+    Item Amount : Rs. 3631
+    GST Amount : Rs. 284
+    Total Payable : Rs. 3915
+
+    This is a computer generated invoice",INV1473,3915,284,2023-05-06,Amazon Seller Services
+113,"Airtel Payments Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1082
+    Date : 2024-05-06
+
+    Item Amount : Rs. 3052
+    GST Amount : Rs. 147
+    Total Payable : Rs. 3199
+
+    This is a computer generated invoice",INV1082,3199,147,2024-05-06,Airtel Payments Bank
+114,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV7929
+    Date : 11 Jan 2023
+
+    Item Amount : Rs. 4187
+    GST Amount : Rs. 386
+    Total Payable : Rs. 4573
+
+    This is a computer generated invoice",INV7929,4573,386,2023-01-11,Jio Platforms
+115,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV4727
+    Date : 15 Jul 2024
+
+    Item Amount : Rs. 1104
+    GST Amount : Rs. 222
+    Total Payable : Rs. 1326
+
+    This is a computer generated invoice",INV4727,1326,222,2024-07-15,Amazon Seller Services
+116,"Flipkart Internet Pvt Ltd
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV8846
+    Date : 2023-11-24
+
+    Item Amount : Rs. 3604
+    GST Amount : Rs. 283
+    Total Payable : Rs. 3887
+
+    This is a computer generated invoice",INV8846,3887,283,2023-11-24,Flipkart Internet Pvt Ltd
+117,"Airtel Payments Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV5727
+    Date : 23-03-2023
+
+    Item Amount : Rs. 3640
+    GST Amount : Rs. 187
+    Total Payable : Rs. 3827
+
+    This is a computer generated invoice",INV5727,3827,187,2023-03-23,Airtel Payments Bank
+118,"Big Bazaar
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6021
+    Date : 15 June 2024
+
+    Item Amount : Rs. 4255
+    GST Amount : Rs. 298
+    Total Payable : Rs. 4553
+
+    This is a computer generated invoice",INV6021,4553,298,2024-06-15,Big Bazaar
+119,"Reliance Retail
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1566
+    Date : 07/09/2023
+
+    Item Amount : Rs. 3322
+    GST Amount : Rs. 265
+    Total Payable : Rs. 3587
+
+    This is a computer generated invoice",INV1566,3587,265,2023-09-07,Reliance Retail
+120,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV4774
+    Date : 2023-12-02
+
+    Item Amount : Rs. 4295
+    GST Amount : Rs. 392
+    Total Payable : Rs. 4687
+
+    This is a computer generated invoice",INV4774,4687,392,2023-12-02,Jio Platforms
+121,"Infosys Limited
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV9422
+    Date : 07 Jun 2023
+
+    Item Amount : Rs. 3201
+    GST Amount : Rs. 392
+    Total Payable : Rs. 3593
+
+    This is a computer generated invoice",INV9422,3593,392,2023-06-07,Infosys Limited
+122,"Airtel Payments Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1071
+    Date : 23 March 2023
+
+    Item Amount : Rs. 4826
+    GST Amount : Rs. 446
+    Total Payable : Rs. 5272
+
+    This is a computer generated invoice",INV1071,5272,446,2023-03-23,Airtel Payments Bank
+123,"Big Bazaar
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV7099
+    Date : 26 Aug 2023
+
+    Item Amount : Rs. 3071
+    GST Amount : Rs. 159
+    Total Payable : Rs. 3230
+
+    This is a computer generated invoice",INV7099,3230,159,2023-08-26,Big Bazaar
+124,"Amazon Seller Services
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV8947
+    Date : 19/11/2023
+
+    Item Amount : Rs. 817
+    GST Amount : Rs. 342
+    Total Payable : Rs. 1159
+
+    This is a computer generated invoice",INV8947,1159,342,2023-11-19,Amazon Seller Services
+125,"Flipkart Internet Pvt Ltd
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3259
+    Date : 05/10/2023
+
+    Item Amount : Rs. 1068
+    GST Amount : Rs. 410
+    Total Payable : Rs. 1478
+
+    This is a computer generated invoice",INV3259,1478,410,2023-10-05,Flipkart Internet Pvt Ltd
+126,"Airtel Payments Bank
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV7409
+    Date : 11 May 2023
+
+    Item Amount : Rs. 4582
+    GST Amount : Rs. 428
+    Total Payable : Rs. 5010
+
+    This is a computer generated invoice",INV7409,5010,428,2023-05-11,Airtel Payments Bank
+127,"Jio Platforms
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV8621
+    Date : 08 Nov 2024
+
+    Item Amount : Rs. 691
+    GST Amount : Rs. 443
+    Total Payable : Rs. 1134
+
+    This is a computer generated invoice",INV8621,1134,443,2024-11-08,Jio Platforms
+128,"Infosys Limited
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV6527
+    Date : 14-08-2023
+
+    Item Amount : Rs. 930
+    GST Amount : Rs. 219
+    Total Payable : Rs. 1149
+
+    This is a computer generated invoice",INV6527,1149,219,2023-08-14,Infosys Limited
+129,"Big Bazaar
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV1143
+    Date : 06/02/2023
+
+    Item Amount : Rs. 1489
+    GST Amount : Rs. 494
+    Total Payable : Rs. 1983
+
+    This is a computer generated invoice",INV1143,1983,494,2023-02-06,Big Bazaar
+130,"Tata Motors
+    GSTIN : 27ABCDE1234F1Z5
+
+    Invoice No : INV3957
+    Date : 24 Sep 2023
+
+    Item Amount : Rs. 2856
+    GST Amount : Rs. 250
+    Total Payable : Rs. 3106
+
+    This is a computer generated invoice",INV3957,3106,250,2023-09-24,Tata Motors

@@ -1,0 +1,912 @@
+[
+  {
+    "invoice_no": "INV6992",
+    "total": "1159",
+    "gst": "208",
+    "date": "2024-08-06",
+    "vendor": "Big Bazaar"
+  },
+  {
+    "invoice_no": "INV2441",
+    "total": "2194",
+    "gst": "376",
+    "date": "2024-05-23",
+    "vendor": "Big Bazaar"
+  },
+  {
+    "invoice_no": "INV9561",
+    "total": "1957",
+    "gst": "96",
+    "date": "2024-02-07",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV5299",
+    "total": "2619",
+    "gst": "336",
+    "date": "2024-09-28",
+    "vendor": "Tata Motors"
+  },
+  {
+    "invoice_no": "INV6865",
+    "total": "2782",
+    "gst": "492",
+    "date": "2023-06-24",
+    "vendor": "DMart"
+  },
+  {
+    "invoice_no": "INV3994",
+    "total": "4620",
+    "gst": "485",
+    "date": "2024-08-11",
+    "vendor": "Flipkart Internet Pvt Ltd"
+  },
+  {
+    "invoice_no": "INV6466",
+    "total": "2464",
+    "gst": "498",
+    "date": "2023-04-07",
+    "vendor": "HDFC Bank"
+  },
+  {
+    "invoice_no": "INV2044",
+    "total": "919",
+    "gst": "268",
+    "date": "2024-11-07",
+    "vendor": "Big Bazaar"
+  },
+  {
+    "invoice_no": "INV4929",
+    "total": "4024",
+    "gst": "353",
+    "date": "2024-12-14",
+    "vendor": "HDFC Bank"
+  },
+  {
+    "invoice_no": "INV2162",
+    "total": "1938",
+    "gst": "224",
+    "date": "2023-02-03",
+    "vendor": "Airtel Payments Bank"
+  },
+  {
+    "invoice_no": "INV7071",
+    "total": "796",
+    "gst": "61",
+    "date": "2024-12-12",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV9793",
+    "total": "1613",
+    "gst": "89",
+    "date": "2024-09-06",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV4283",
+    "total": "2824",
+    "gst": "374",
+    "date": "2023-09-30",
+    "vendor": "Tata Motors"
+  },
+  {
+    "invoice_no": "INV5393",
+    "total": "3121",
+    "gst": "301",
+    "date": "2024-10-13",
+    "vendor": "HDFC Bank"
+  },
+  {
+    "invoice_no": "INV5452",
+    "total": "5131",
+    "gst": "300",
+    "date": "2024-09-30",
+    "vendor": "Wipro Technologies"
+  },
+  {
+    "invoice_no": "INV6924",
+    "total": "1336",
+    "gst": "314",
+    "date": "2023-12-25",
+    "vendor": "Airtel Payments Bank"
+  },
+  {
+    "invoice_no": "INV6155",
+    "total": "4451",
+    "gst": "253",
+    "date": "2023-03-26",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV8966",
+    "total": "2151",
+    "gst": "52",
+    "date": "2024-12-04",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV2142",
+    "total": "4432",
+    "gst": "344",
+    "date": "2024-07-08",
+    "vendor": "HDFC Bank"
+  },
+  {
+    "invoice_no": "INV3075",
+    "total": "4184",
+    "gst": "491",
+    "date": "2023-05-14",
+    "vendor": "DMart"
+  },
+  {
+    "invoice_no": "INV7086",
+    "total": "739",
+    "gst": "74",
+    "date": "2023-06-16",
+    "vendor": "Reliance Retail"
+  },
+  {
+    "invoice_no": "INV5637",
+    "total": "2595",
+    "gst": "246",
+    "date": "2023-09-01",
+    "vendor": "Tata Motors"
+  },
+  {
+    "invoice_no": "INV5872",
+    "total": "1040",
+    "gst": "111",
+    "date": "2023-02-14",
+    "vendor": "Wipro Technologies"
+  },
+  {
+    "invoice_no": "INV1505",
+    "total": "2071",
+    "gst": "267",
+    "date": "2024-09-27",
+    "vendor": "Airtel Payments Bank"
+  },
+  {
+    "invoice_no": "INV4857",
+    "total": "1169",
+    "gst": "423",
+    "date": "2023-06-03",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV3176",
+    "total": "2151",
+    "gst": "68",
+    "date": "2023-11-23",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV5904",
+    "total": "3155",
+    "gst": "324",
+    "date": "2023-10-06",
+    "vendor": "Airtel Payments Bank"
+  },
+  {
+    "invoice_no": "INV8857",
+    "total": "4460",
+    "gst": "369",
+    "date": "2024-02-16",
+    "vendor": "Big Bazaar"
+  },
+  {
+    "invoice_no": "INV7330",
+    "total": "908",
+    "gst": "204",
+    "date": "2023-07-03",
+    "vendor": "Airtel Payments Bank"
+  },
+  {
+    "invoice_no": "INV5878",
+    "total": "3182",
+    "gst": "139",
+    "date": "2023-06-20",
+    "vendor": "HDFC Bank"
+  },
+  {
+    "invoice_no": "INV1172",
+    "total": "3333",
+    "gst": "123",
+    "date": "2024-09-22",
+    "vendor": "Infosys Limited"
+  },
+  {
+    "invoice_no": "INV6939",
+    "total": "3405",
+    "gst": "489",
+    "date": "2024-12-08",
+    "vendor": "DMart"
+  },
+  {
+    "invoice_no": "INV7845",
+    "total": "1220",
+    "gst": "323",
+    "date": "2024-10-11",
+    "vendor": "Big Bazaar"
+  },
+  {
+    "invoice_no": "INV9679",
+    "total": "4278",
+    "gst": "163",
+    "date": "2023-05-04",
+    "vendor": "Wipro Technologies"
+  },
+  {
+    "invoice_no": "INV3275",
+    "total": "3509",
+    "gst": "52",
+    "date": "2023-02-17",
+    "vendor": "ICICI Bank"
+  },
+  {
+    "invoice_no": "INV8974",
+    "total": "5059",
+    "gst": "499",
+    "date": "2024-09-26",
+    "vendor": "Reliance Retail"
+  },
+  {
+    "invoice_no": "INV8588",
+    "total": "4305",
+    "gst": "324",
+    "date": "2024-11-20",
+    "vendor": "Infosys Limited"
+  },
+  {
+    "invoice_no": "INV2888",
+    "total": "1974",
+    "gst": "121",
+    "date": "2023-03-30",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV2858",
+    "total": "1729",
+    "gst": "428",
+    "date": "2023-04-11",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV9176",
+    "total": "4968",
+    "gst": "229",
+    "date": "2023-11-16",
+    "vendor": "Infosys Limited"
+  },
+  {
+    "invoice_no": "INV2167",
+    "total": "1067",
+    "gst": "274",
+    "date": "2023-05-14",
+    "vendor": "Flipkart Internet Pvt Ltd"
+  },
+  {
+    "invoice_no": "INV2819",
+    "total": "2261",
+    "gst": "93",
+    "date": "2023-11-05",
+    "vendor": "Big Bazaar"
+  },
+  {
+    "invoice_no": "INV6454",
+    "total": "4412",
+    "gst": "393",
+    "date": "2023-01-27",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV6626",
+    "total": "2501",
+    "gst": "217",
+    "date": "2023-04-15",
+    "vendor": "Tata Motors"
+  },
+  {
+    "invoice_no": "INV7850",
+    "total": "2665",
+    "gst": "353",
+    "date": "2024-04-29",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV5493",
+    "total": "3125",
+    "gst": "312",
+    "date": "2023-04-26",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV6474",
+    "total": "1468",
+    "gst": "325",
+    "date": "2023-11-02",
+    "vendor": "Reliance Retail"
+  },
+  {
+    "invoice_no": "INV3730",
+    "total": "2854",
+    "gst": "205",
+    "date": "2023-01-25",
+    "vendor": "HDFC Bank"
+  },
+  {
+    "invoice_no": "INV8165",
+    "total": "834",
+    "gst": "143",
+    "date": "2023-09-04",
+    "vendor": "DMart"
+  },
+  {
+    "invoice_no": "INV3572",
+    "total": "2704",
+    "gst": "126",
+    "date": "2024-06-23",
+    "vendor": "HDFC Bank"
+  },
+  {
+    "invoice_no": "INV2118",
+    "total": "1709",
+    "gst": "313",
+    "date": "2024-11-01",
+    "vendor": "HDFC Bank"
+  },
+  {
+    "invoice_no": "INV2459",
+    "total": "4409",
+    "gst": "405",
+    "date": "2024-01-09",
+    "vendor": "DMart"
+  },
+  {
+    "invoice_no": "INV8541",
+    "total": "4804",
+    "gst": "224",
+    "date": "2024-12-17",
+    "vendor": "Reliance Retail"
+  },
+  {
+    "invoice_no": "INV7025",
+    "total": "594",
+    "gst": "58",
+    "date": "2024-01-30",
+    "vendor": "ICICI Bank"
+  },
+  {
+    "invoice_no": "INV3256",
+    "total": "2306",
+    "gst": "184",
+    "date": "2023-07-13",
+    "vendor": "Tata Motors"
+  },
+  {
+    "invoice_no": "INV5996",
+    "total": "4470",
+    "gst": "104",
+    "date": "2024-01-06",
+    "vendor": "Flipkart Internet Pvt Ltd"
+  },
+  {
+    "invoice_no": "INV1127",
+    "total": "2389",
+    "gst": "62",
+    "date": "2023-11-12",
+    "vendor": "Airtel Payments Bank"
+  },
+  {
+    "invoice_no": "INV4685",
+    "total": "3005",
+    "gst": "228",
+    "date": "2023-06-18",
+    "vendor": "Wipro Technologies"
+  },
+  {
+    "invoice_no": "INV3011",
+    "total": "2630",
+    "gst": "347",
+    "date": "2023-09-04",
+    "vendor": "ICICI Bank"
+  },
+  {
+    "invoice_no": "INV4147",
+    "total": "2184",
+    "gst": "211",
+    "date": "2023-03-04",
+    "vendor": "Big Bazaar"
+  },
+  {
+    "invoice_no": "INV3903",
+    "total": "3537",
+    "gst": "488",
+    "date": "2024-08-15",
+    "vendor": "Infosys Limited"
+  },
+  {
+    "invoice_no": "INV1158",
+    "total": "2046",
+    "gst": "261",
+    "date": "2024-05-02",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV9775",
+    "total": "3355",
+    "gst": "67",
+    "date": "2023-05-24",
+    "vendor": "Reliance Retail"
+  },
+  {
+    "invoice_no": "INV8831",
+    "total": "2516",
+    "gst": "360",
+    "date": "2023-02-24",
+    "vendor": "Wipro Technologies"
+  },
+  {
+    "invoice_no": "INV3348",
+    "total": "2173",
+    "gst": "330",
+    "date": "2024-06-05",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV2765",
+    "total": "2993",
+    "gst": "116",
+    "date": "2024-09-26",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV1342",
+    "total": "4208",
+    "gst": "308",
+    "date": "2023-07-16",
+    "vendor": "Reliance Retail"
+  },
+  {
+    "invoice_no": "INV9546",
+    "total": "2054",
+    "gst": "170",
+    "date": "2023-11-25",
+    "vendor": "Airtel Payments Bank"
+  },
+  {
+    "invoice_no": "INV3991",
+    "total": "3080",
+    "gst": "317",
+    "date": "2024-01-29",
+    "vendor": "Tata Motors"
+  },
+  {
+    "invoice_no": "INV1874",
+    "total": "963",
+    "gst": "288",
+    "date": "2023-07-09",
+    "vendor": "Flipkart Internet Pvt Ltd"
+  },
+  {
+    "invoice_no": "INV3965",
+    "total": "2446",
+    "gst": "243",
+    "date": "2023-08-17",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV3319",
+    "total": "2623",
+    "gst": "369",
+    "date": "2023-06-13",
+    "vendor": "Airtel Payments Bank"
+  },
+  {
+    "invoice_no": "INV6347",
+    "total": "749",
+    "gst": "126",
+    "date": "2023-08-30",
+    "vendor": "Big Bazaar"
+  },
+  {
+    "invoice_no": "INV2353",
+    "total": "3972",
+    "gst": "292",
+    "date": "2023-11-27",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV9312",
+    "total": "5043",
+    "gst": "213",
+    "date": "2023-09-17",
+    "vendor": "Flipkart Internet Pvt Ltd"
+  },
+  {
+    "invoice_no": "INV8071",
+    "total": "4530",
+    "gst": "399",
+    "date": "2023-07-05",
+    "vendor": "HDFC Bank"
+  },
+  {
+    "invoice_no": "INV7497",
+    "total": "2370",
+    "gst": "340",
+    "date": "2024-03-28",
+    "vendor": "Tata Motors"
+  },
+  {
+    "invoice_no": "INV5439",
+    "total": "1975",
+    "gst": "198",
+    "date": "2024-12-02",
+    "vendor": "Infosys Limited"
+  },
+  {
+    "invoice_no": "INV3701",
+    "total": "2882",
+    "gst": "425",
+    "date": "2023-03-10",
+    "vendor": "Reliance Retail"
+  },
+  {
+    "invoice_no": "INV6719",
+    "total": "2134",
+    "gst": "301",
+    "date": "2023-10-04",
+    "vendor": "ICICI Bank"
+  },
+  {
+    "invoice_no": "INV9231",
+    "total": "5000",
+    "gst": "179",
+    "date": "2023-11-25",
+    "vendor": "DMart"
+  },
+  {
+    "invoice_no": "INV7508",
+    "total": "3878",
+    "gst": "307",
+    "date": "2023-08-26",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV6919",
+    "total": "1151",
+    "gst": "253",
+    "date": "2024-05-06",
+    "vendor": "Wipro Technologies"
+  },
+  {
+    "invoice_no": "INV6285",
+    "total": "2359",
+    "gst": "449",
+    "date": "2024-07-23",
+    "vendor": "DMart"
+  },
+  {
+    "invoice_no": "INV9098",
+    "total": "4919",
+    "gst": "135",
+    "date": "2024-01-10",
+    "vendor": "ICICI Bank"
+  },
+  {
+    "invoice_no": "INV3511",
+    "total": "5025",
+    "gst": "97",
+    "date": "2024-06-16",
+    "vendor": "Infosys Limited"
+  },
+  {
+    "invoice_no": "INV2376",
+    "total": "2807",
+    "gst": "316",
+    "date": "2023-12-03",
+    "vendor": "ICICI Bank"
+  },
+  {
+    "invoice_no": "INV3979",
+    "total": "2568",
+    "gst": "243",
+    "date": "2023-05-31",
+    "vendor": "Infosys Limited"
+  },
+  {
+    "invoice_no": "INV1007",
+    "total": "2421",
+    "gst": "151",
+    "date": "2024-03-15",
+    "vendor": "Tata Motors"
+  },
+  {
+    "invoice_no": "INV4575",
+    "total": "897",
+    "gst": "328",
+    "date": "2024-03-10",
+    "vendor": "Wipro Technologies"
+  },
+  {
+    "invoice_no": "INV3188",
+    "total": "3217",
+    "gst": "336",
+    "date": "2023-06-11",
+    "vendor": "Reliance Retail"
+  },
+  {
+    "invoice_no": "INV5577",
+    "total": "1728",
+    "gst": "75",
+    "date": "2023-05-11",
+    "vendor": "HDFC Bank"
+  },
+  {
+    "invoice_no": "INV6161",
+    "total": "5205",
+    "gst": "369",
+    "date": "2024-05-13",
+    "vendor": "DMart"
+  },
+  {
+    "invoice_no": "INV7203",
+    "total": "1746",
+    "gst": "365",
+    "date": "2024-02-25",
+    "vendor": "Big Bazaar"
+  },
+  {
+    "invoice_no": "INV3615",
+    "total": "1450",
+    "gst": "239",
+    "date": "2024-01-20",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV1584",
+    "total": "1930",
+    "gst": "324",
+    "date": "2024-10-31",
+    "vendor": "ICICI Bank"
+  },
+  {
+    "invoice_no": "INV5310",
+    "total": "5128",
+    "gst": "169",
+    "date": "2024-07-09",
+    "vendor": "Infosys Limited"
+  },
+  {
+    "invoice_no": "INV4045",
+    "total": "4417",
+    "gst": "81",
+    "date": "2023-10-03",
+    "vendor": "Infosys Limited"
+  },
+  {
+    "invoice_no": "INV3225",
+    "total": "2954",
+    "gst": "349",
+    "date": "2024-04-09",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV1315",
+    "total": "3851",
+    "gst": "345",
+    "date": "2024-03-17",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV7708",
+    "total": "3604",
+    "gst": "68",
+    "date": "2024-05-04",
+    "vendor": "Infosys Limited"
+  },
+  {
+    "invoice_no": "INV2064",
+    "total": "1100",
+    "gst": "58",
+    "date": "2023-06-04",
+    "vendor": "Flipkart Internet Pvt Ltd"
+  },
+  {
+    "invoice_no": "INV1285",
+    "total": "1902",
+    "gst": "251",
+    "date": "2024-05-12",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV2723",
+    "total": "4776",
+    "gst": "222",
+    "date": "2023-02-21",
+    "vendor": "Airtel Payments Bank"
+  },
+  {
+    "invoice_no": "INV2607",
+    "total": "1782",
+    "gst": "493",
+    "date": "2023-07-17",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV6932",
+    "total": "3295",
+    "gst": "126",
+    "date": "2024-04-18",
+    "vendor": "Big Bazaar"
+  },
+  {
+    "invoice_no": "INV8130",
+    "total": "4038",
+    "gst": "487",
+    "date": "2024-07-21",
+    "vendor": "Tata Motors"
+  },
+  {
+    "invoice_no": "INV6895",
+    "total": "923",
+    "gst": "50",
+    "date": "2024-07-29",
+    "vendor": "DMart"
+  },
+  {
+    "invoice_no": "INV3240",
+    "total": "1109",
+    "gst": "245",
+    "date": "2023-08-18",
+    "vendor": "HDFC Bank"
+  },
+  {
+    "invoice_no": "INV1945",
+    "total": "4994",
+    "gst": "443",
+    "date": "2023-02-16",
+    "vendor": "ICICI Bank"
+  },
+  {
+    "invoice_no": "INV3623",
+    "total": "2131",
+    "gst": "311",
+    "date": "2024-12-24",
+    "vendor": "HDFC Bank"
+  },
+  {
+    "invoice_no": "INV1473",
+    "total": "3915",
+    "gst": "284",
+    "date": "2023-05-06",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV1082",
+    "total": "3199",
+    "gst": "147",
+    "date": "2024-05-06",
+    "vendor": "Airtel Payments Bank"
+  },
+  {
+    "invoice_no": "INV7929",
+    "total": "4573",
+    "gst": "386",
+    "date": "2023-01-11",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV4727",
+    "total": "1326",
+    "gst": "222",
+    "date": "2024-07-15",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV8846",
+    "total": "3887",
+    "gst": "283",
+    "date": "2023-11-24",
+    "vendor": "Flipkart Internet Pvt Ltd"
+  },
+  {
+    "invoice_no": "INV5727",
+    "total": "3827",
+    "gst": "187",
+    "date": "2023-03-23",
+    "vendor": "Airtel Payments Bank"
+  },
+  {
+    "invoice_no": "INV6021",
+    "total": "4553",
+    "gst": "298",
+    "date": "2024-06-15",
+    "vendor": "Big Bazaar"
+  },
+  {
+    "invoice_no": "INV1566",
+    "total": "3587",
+    "gst": "265",
+    "date": "2023-09-07",
+    "vendor": "Reliance Retail"
+  },
+  {
+    "invoice_no": "INV4774",
+    "total": "4687",
+    "gst": "392",
+    "date": "2023-12-02",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV9422",
+    "total": "3593",
+    "gst": "392",
+    "date": "2023-06-07",
+    "vendor": "Infosys Limited"
+  },
+  {
+    "invoice_no": "INV1071",
+    "total": "5272",
+    "gst": "446",
+    "date": "2023-03-23",
+    "vendor": "Airtel Payments Bank"
+  },
+  {
+    "invoice_no": "INV7099",
+    "total": "3230",
+    "gst": "159",
+    "date": "2023-08-26",
+    "vendor": "Big Bazaar"
+  },
+  {
+    "invoice_no": "INV8947",
+    "total": "1159",
+    "gst": "342",
+    "date": "2023-11-19",
+    "vendor": "Amazon Seller Services"
+  },
+  {
+    "invoice_no": "INV3259",
+    "total": "1478",
+    "gst": "410",
+    "date": "2023-10-05",
+    "vendor": "Flipkart Internet Pvt Ltd"
+  },
+  {
+    "invoice_no": "INV7409",
+    "total": "5010",
+    "gst": "428",
+    "date": "2023-05-11",
+    "vendor": "Airtel Payments Bank"
+  },
+  {
+    "invoice_no": "INV8621",
+    "total": "1134",
+    "gst": "443",
+    "date": "2024-11-08",
+    "vendor": "Jio Platforms"
+  },
+  {
+    "invoice_no": "INV6527",
+    "total": "1149",
+    "gst": "219",
+    "date": "2023-08-14",
+    "vendor": "Infosys Limited"
+  },
+  {
+    "invoice_no": "INV1143",
+    "total": "1983",
+    "gst": "494",
+    "date": "2023-02-06",
+    "vendor": "Big Bazaar"
+  },
+  {
+    "invoice_no": "INV3957",
+    "total": "3106",
+    "gst": "250",
+    "date": "2023-09-24",
+    "vendor": "Tata Motors"
+  }
+]
